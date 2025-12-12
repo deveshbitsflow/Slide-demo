@@ -1,0 +1,9 @@
+h3{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.spacer{
+    margin-top: 900px;
+}

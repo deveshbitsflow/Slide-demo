@@ -1,0 +1,104 @@
+
+.slider-window {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.Review-main {
+  width: 330px;
+  flex-shrink: 0;
+  padding: 20px;
+  margin-right: 25px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+
+
+.rate {
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.green {
+  background: #d5f5c3;
+  color: #2d8a21;
+}
+
+.orange {
+  background: #ffe2c6;
+  color: #d97706;
+}
+
+
+.header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.start-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stars {
+  color: #7bc043;
+  font-size: 14px;
+}
+
+.start-number {
+  color: orange;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.title {
+  margin: 15px 0 10px;
+  font-size: 18px;
+  color: #2d7a18;
+}
+
+.rating-list .item {
+  display: flex;
+  justify-content: space-between;
+  margin: 3px 0;
+  font-size: 15px;
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.date {
+  font-size: 12px;
+  color: gray;
+}
+
+.review-btn {
+  background: #7cb342;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}

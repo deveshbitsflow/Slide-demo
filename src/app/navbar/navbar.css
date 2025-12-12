@@ -1,0 +1,100 @@
+.navbar {
+  background-color: #6E9832;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  position: fixed;
+      position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 15px 30px;
+    z-index: 1000;
+    border-bottom: 0 solid hsla(0, 0%, 100%, 0);
+    background-color: #6c9b2e;
+    
+}
+
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 45px;
+}
+
+.brand-text {
+  font-size: 22px;
+  font-weight: 500;
+  color: white;
+}
+
+.tagline {
+  font-size: 13px;
+  color: white;
+  margin-left: 5px;
+}
+
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin-left: 250px;
+  text-decoration: none;
+}
+
+.nav-list li {
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.nav-list li:hover {
+  text-decoration: none;
+}
+.nav-list a{
+  color: white;
+  text-decoration: none;
+}
+
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.review-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  margin-left: 50px;
+}
+
+.profile-icon {
+  background-color: white;
+  height: 38px;
+  width: 38px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.profile-icon i {
+  font-size: 22px;
+  color: #6E9832;
+}

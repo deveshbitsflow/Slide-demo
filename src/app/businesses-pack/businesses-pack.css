@@ -1,0 +1,62 @@
+.pricing-card {
+  width: 300px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  position: relative;
+
+}
+
+
+.badge {
+  background-color: #d1f0e1;
+  color: #155724;
+  font-weight: 500;
+  font-size: .875rem;
+  padding: 6px 14px;
+  border-radius: 20px;
+
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.plan-desc {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 12px 0 24px;
+}
+
+
+.price {
+  font-size: 36px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.currency {
+  font-size: 22px;
+  vertical-align: top;
+}
+
+.old-price {
+  font-size: 14px;
+  color: #9ca3af;
+  text-decoration: line-through;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+.main-content{
+    display: flex;
+    margin: 10px;
+    gap: 10px;
+}
+
+
+
+
+

@@ -1,0 +1,80 @@
+<div *ngIf="showModal" class="modal-overlay">
+
+  <div class="business-modal">
+
+    <div class="modal-header">
+      <h3>List your business</h3>
+      <span class="close-btn" (click)="closeModal()">×</span>
+    </div>
+
+    <form class="business-form">
+
+      <label>Name</label>
+      <input type="text" [(ngModel)]="formData.name" name="name" required="" placeholder="Enter your name">
+
+      <div class="two-col">
+        <div>
+          <label>Contact</label>
+        <input
+  type="tel"
+  [(ngModel)]="formData.contact"
+  name="contact"
+  required
+  maxlength="10"
+  pattern="[0-9]*"
+  inputmode="numeric"
+  class="form-control"
+  placeholder="Enter 10-digit mobile number">
+  <div> </div>
+
+
+        </div>
+        <div>
+          <label>Email</label> 
+          <input type="email" [(ngModel)]="formData.email" name="email" required  placeholder="Enter your email">
+        </div>
+      </div>
+
+      <label>Business Name</label>
+      <input type="text" [(ngModel)]="formData.businessName" name="businessName">
+
+      <label>Website URL</label>
+      <input type="text" [(ngModel)]="formData.website" name="website">
+
+      <div class="two-col">
+        <div>
+          <label>Category</label>
+          <select [(ngModel)]="formData.category" name="category">
+  <option value="">Select Category</option>
+  <option value="Food & Bar">Food & Bar</option>
+  <option value="Hotels">Hotels</option>
+  <option value="Beauty & Fitness">Beauty & Fitness</option>
+  <option value="Tours & Travel">Tours & Travel</option>
+  <option value="Retail Stores">Retail Stores</option>
+  <option value="Automobile">Automobile</option>
+  <option value="Real Estate Services">Real Estate Services</option>
+  <option value="Event">Event</option>
+</select>
+
+        </div>
+        <div>
+          <label>Sub Category *</label>
+          <select [(ngModel)]="formData.category" name="subcategory">
+  <option value="">Select Category</option>
+  <option value="Food & Bar">Food & Bar</option>
+  <option value="Hotels">Hotels</option>
+  <option value="Beauty & Fitness">Beauty & Fitness</option>
+  <option value="Tours & Travel">Tours & Travel</option>
+  <option value="Retail Stores">Retail Stores</option>
+  <option value="Automobile">Automobile</option>
+  <option value="Real Estate Services">Real Estate Services</option>
+  <option value="Event">Event</option>
+</select>
+
+        </div>
+      </div>
+
+      <button class="submit-btn">Submit</button>
+    </form>
+  </div>
+</div>
